@@ -1,0 +1,695 @@
+<!DOCTYPE html>
+<html lang="{{fr||en}}">
+
+<head>
+<!-- @head -->
+</head>
+
+<body>
+
+  <!--
+    - #MAIN
+  -->
+
+  <main>
+
+    <!--
+      - #SIDEBAR
+    -->
+
+    <aside class="sidebar" data-sidebar>
+
+      <div class="sidebar-info">
+
+        <figure class="avatar-box">
+          <img src="./assets/images/avatar-160.webp"
+            srcset="./assets/images/avatar-160.webp 160w, ./assets/images/avatar-320.webp 320w"
+            sizes="(min-width: 1250px) 150px, (min-width: 580px) 120px, 80px"
+            alt="KABORE Pawendtaore Landry" width="80" height="80" fetchpriority="high">
+        </figure>
+
+        <div class="info-content">
+          <h1 class="name" title="KABORE Pawendtaore Landry">KABORE Landry</h1>
+
+          <p class="title">{{Ingénieur Full-Stack · Consultant||Full-Stack Engineer · Consultant}}</p>
+        </div>
+
+        <div class="sidebar-tools">
+          <p class="availability"><i class="availability-dot" aria-hidden="true"></i>{{Disponible pour missions||Available for projects}}</p>
+
+        <div class="lang-switch">
+          <a class="lang-btn{{ active||}}" href="{{$frUrl}}" hreflang="fr" lang="fr" data-lang-btn="fr" aria-label="Français"{{ aria-current="true"||}}>FR</a>
+          <a class="lang-btn{{|| active}}" href="{{$enUrl}}" hreflang="en" lang="en" data-lang-btn="en" aria-label="English"{{|| aria-current="true"}}>EN</a>
+          <button type="button" class="theme-btn" data-theme-btn aria-label="{{Changer de thème (clair / sombre)||Toggle theme (light / dark)}}">
+            <ion-icon name="sunny-outline" class="icon-sun"></ion-icon>
+            <ion-icon name="moon-outline" class="icon-moon"></ion-icon>
+          </button>
+        </div>
+        </div>
+
+        <button class="info_more-btn" data-sidebar-btn aria-expanded="false" aria-controls="sidebar-more">
+          <span>{{Afficher les contacts||Show contacts}}</span>
+
+          <ion-icon name="chevron-down"></ion-icon>
+        </button>
+
+      </div>
+
+      <div class="sidebar-info_more" id="sidebar-more">
+
+        <div class="separator"></div>
+
+        <ul class="contacts-list">
+
+          <li class="contact-item">
+            <div class="icon-box"><ion-icon name="mail-outline"></ion-icon></div>
+            <div class="contact-info">
+              <p class="contact-title">Email</p>
+              <div class="contact-row">
+                <a href="mailto:{{$email}}" class="contact-link">{{$email}}</a>
+                <button type="button" class="copy-btn" data-copy="{{$email}}" aria-label="{{Copier l’adresse e-mail||Copy email address}}"><ion-icon name="copy-outline"></ion-icon></button>
+              </div>
+            </div>
+          </li>
+
+          <li class="contact-item">
+            <div class="icon-box"><ion-icon name="phone-portrait-outline"></ion-icon></div>
+            <div class="contact-info">
+              <p class="contact-title">{{Téléphone||Phone}}</p>
+              <div class="contact-row">
+                <a href="tel:{{$phone}}" class="contact-link">{{$phoneDisplay}}</a>
+                <button type="button" class="copy-btn" data-copy="{{$phone}}" aria-label="{{Copier le numéro de téléphone||Copy phone number}}"><ion-icon name="copy-outline"></ion-icon></button>
+              </div>
+            </div>
+          </li>
+
+          <li class="contact-item">
+            <div class="icon-box"><ion-icon name="language-outline"></ion-icon></div>
+            <div class="contact-info">
+              <p class="contact-title">{{Langues||Languages}}</p>
+              <p class="contact-link">{{Français (natif) · Anglais (courant)||French (native) · English (fluent)}}</p>
+            </div>
+          </li>
+
+          <li class="contact-item">
+            <div class="icon-box"><ion-icon name="location-outline"></ion-icon></div>
+            <div class="contact-info">
+              <p class="contact-title">{{Localisation||Location}}</p>
+              <address>{{Ouagadougou, Burkina Faso (télétravail international)||Ouagadougou, Burkina Faso (available for international remote work)}}</address>
+            </div>
+          </li>
+
+        </ul>
+
+        <div class="separator"></div>
+
+        <ul class="social-list">
+          <li class="social-item"><a href="{{$github}}" target="_blank" rel="noopener" class="social-link" aria-label="GitHub"><ion-icon name="logo-github"></ion-icon></a></li>
+          <li class="social-item"><a href="{{$linkedin}}" target="_blank" rel="noopener" class="social-link" aria-label="LinkedIn"><ion-icon name="logo-linkedin"></ion-icon></a></li>
+          <li class="social-item"><a href="https://wa.me/{{$whatsapp}}" target="_blank" rel="noopener" class="social-link" aria-label="WhatsApp"><ion-icon name="logo-whatsapp"></ion-icon></a></li>
+          <!-- @if facebook --><li class="social-item"><a href="{{$facebook}}" target="_blank" rel="noopener" class="social-link" aria-label="Facebook"><ion-icon name="logo-facebook"></ion-icon></a></li><!-- @endif -->
+        </ul>
+
+        <a class="cv-btn cv-btn-sidebar" href="./assets/cv/KABORE_Landry_CV_{{FR||EN}}.pdf" download>
+          <ion-icon name="download-outline"></ion-icon>
+          <span>{{Télécharger mon CV (PDF)||Download my CV (PDF)}}</span>
+        </a>
+
+      </div>
+
+    </aside>
+
+
+
+
+
+    <!--
+      - #main-content
+    -->
+
+    <div class="main-content">
+
+      <!--
+        - #NAVBAR
+      -->
+
+      <nav class="navbar" aria-label="{{Navigation principale||Main navigation}}">
+
+        <ul class="navbar-list">
+
+          <li class="navbar-item">
+            <a class="navbar-link active" href="#about" data-nav-link data-page-target="about" aria-current="page">{{À propos||About}}</a>
+          </li>
+
+          <li class="navbar-item">
+            <a class="navbar-link" href="#resume" data-nav-link data-page-target="resume">{{CV||Resume}}</a>
+          </li>
+
+          <li class="navbar-item">
+            <a class="navbar-link" href="#portfolio" data-nav-link data-page-target="portfolio">Portfolio</a>
+          </li>
+
+          <li class="navbar-item">
+            <a class="navbar-link" href="#contact" data-nav-link data-page-target="contact">Contact</a>
+          </li>
+
+        </ul>
+
+      </nav>
+
+
+
+
+
+      <!--
+        - #ABOUT
+      -->
+
+      <article class="about  active" data-page="about">
+
+        <header>
+          <h2 class="h2 article-title" data-en="About me">À propos de moi</h2>
+        </header>
+
+        <p class="tagline">{{Je transforme les processus métier en applications fiables, de l’ERP au cloud souverain.||I turn business processes into reliable software, from ERP to sovereign cloud.}}</p>
+
+        <section class="about-text">
+          <p data-en="Full-stack software engineer and digital solutions consultant based in Ouagadougou. I have worked for banks, state-owned companies, the international airports of Burkina Faso, and businesses in industry, freight and real estate. I take a project from requirements gathering through to production, then train users and provide support.">Ingénieur logiciel full-stack et consultant en solutions numériques basé à Ouagadougou. J'ai travaillé pour des banques, des sociétés d'État, les aéroports internationaux du Burkina Faso et des entreprises de l'industrie, du fret et de l'immobilier. Je prends un projet au recueil des besoins et je le mène jusqu'à la mise en production, puis je forme les utilisateurs et j'assure le support.</p>
+
+          <p data-en="I am comfortable in four areas: ERP (Odoo, certified e-invoicing), collaboration and document management (SharePoint Online, Microsoft 365, mail management, archiving), hosting and migration to a sovereign cloud, and custom business application development. I work in French and English.">Je suis à l'aise sur quatre terrains : les ERP (Odoo, facturation électronique certifiée), la collaboration et la gestion documentaire (SharePoint Online, Microsoft 365, courrier, archivage), l'hébergement et la migration vers un cloud souverain, et le développement d'applications métier sur mesure. Je travaille en français et en anglais.</p>
+        </section>
+
+
+        <!--
+          - service
+        -->
+
+        <section class="service">
+
+          <h3 class="h3 service-title" data-en="What I'm doing">Ce que je fais</h3>
+
+          <ul class="service-list">
+
+            <li class="service-item">
+
+              <div class="service-icon-box">
+                <ion-icon name="code-slash-outline"></ion-icon>
+              </div>
+
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title" data-en="Full-Stack Development">Développement Full-Stack</h4>
+
+                <p class="service-item-text" data-en="Modern web applications with React, Next.js, Node.js, PHP and Python.">
+                  Applications web modernes avec React, Next.js, Node.js, PHP et Python.
+                </p>
+              </div>
+
+            </li>
+
+            <li class="service-item">
+
+              <div class="service-icon-box">
+                <ion-icon name="layers-outline"></ion-icon>
+              </div>
+
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">ERP Odoo</h4>
+
+                <p class="service-item-text" data-en="Custom Odoo module development and business process digitalization.">
+                  Développement de modules Odoo sur mesure et digitalisation de processus métier.
+                </p>
+              </div>
+
+            </li>
+
+            <li class="service-item">
+
+              <div class="service-icon-box">
+                <ion-icon name="cloud-outline"></ion-icon>
+              </div>
+
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">Cloud & DevOps</h4>
+
+                <p class="service-item-text" data-en="Hosting, WHM/cPanel, WHMCS, Docker and infrastructure migrations.">
+                  Hébergement, WHM/cPanel, WHMCS, Docker et migrations d'infrastructures.
+                </p>
+              </div>
+
+            </li>
+
+            <li class="service-item">
+
+              <div class="service-icon-box">
+                <ion-icon name="grid-outline"></ion-icon>
+              </div>
+
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">Microsoft 365</h4>
+
+                <p class="service-item-text" data-en="SharePoint Online deployment, document libraries, access rights and business workflows.">
+                  Déploiement SharePoint Online, bibliothèques de documents, droits d’accès et workflows métier.
+                </p>
+              </div>
+
+            </li>
+
+            <li class="service-item">
+
+              <div class="service-icon-box">
+                <ion-icon name="briefcase-outline"></ion-icon>
+              </div>
+
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title" data-en="Consulting &amp; Pre-Sales">Conseil &amp; avant-vente</h4>
+
+                <p class="service-item-text" data-en="Website and system audits, technical proposals, quotes and public tenders.">Audit de sites et de l’existant, propositions techniques, devis et appels d’offres.</p>
+              </div>
+
+            </li>
+
+            <li class="service-item">
+
+              <div class="service-icon-box">
+                <ion-icon name="documents-outline"></ion-icon>
+              </div>
+
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title" data-en="Document Management">Gestion documentaire</h4>
+
+                <p class="service-item-text" data-en="Electronic mail management, archiving and approval workflows.">Gestion électronique du courrier, archivage et workflows de validation.</p>
+              </div>
+
+            </li>
+
+          </ul>
+
+        </section>
+
+        <section class="tech">
+
+          <h3 class="h3 section-title" data-en="Technologies I use">Technologies que j’utilise</h3>
+
+          <!-- @tech -->
+
+        </section>
+
+        <section class="references">
+
+          <h3 class="h3 section-title">{{Secteurs &amp; références||Sectors &amp; references}}</h3>
+
+<!-- @clients -->
+
+        </section>
+
+      </article>
+
+
+
+
+
+      <!--
+        - #RESUME
+      -->
+
+      <article class="resume" data-page="resume">
+
+        <header>
+          <h2 class="h2 article-title" data-en="Resume">CV</h2>
+          <div class="cv-actions">
+            <a class="cv-btn" href="./assets/cv/KABORE_Landry_CV_{{FR||EN}}.pdf" download>
+              <ion-icon name="download-outline"></ion-icon>
+              <span>{{Télécharger mon CV (PDF)||Download my CV (PDF)}}</span>
+            </a>
+            <button type="button" class="cv-btn cv-btn-ghost" data-print>
+              <ion-icon name="print-outline"></ion-icon>
+              <span>{{Imprimer cette page||Print this page}}</span>
+            </button>
+          </div>
+        </header>
+
+        <section class="timeline">
+
+          <div class="title-wrapper">
+            <div class="icon-box">
+              <ion-icon name="briefcase-outline"></ion-icon>
+            </div>
+
+            <h3 class="h3" data-en="Experience">Expérience</h3>
+          </div>
+
+          <ol class="timeline-list">
+
+            <li class="timeline-item">
+
+              <h4 class="h4 timeline-item-title" data-en="Full-Stack Software Engineer — Digital Station">Ingénieur Logiciel Full-Stack — Digital Station</h4>
+
+              <span data-en="September 2026 — Present">Septembre 2026 — Aujourd'hui</span>
+
+              <ul class="timeline-text timeline-bullets">
+                <li data-en="Audit organisations’ websites and online presence, then propose redesigns or business solutions.">Audit de sites web et de la présence en ligne d'organisations, puis propositions de refonte ou de solutions métier.</li>
+                <li data-en="Prepare quotes for software licences, including Microsoft 365 and Windows.">Cotations et devis pour la fourniture de licences logicielles, dont Microsoft 365 et Windows.</li>
+                <li data-en="Structured the DigiERP, DigiVisit and DigiCourrier catalogue and ran online demos for prospects.">Structuration du catalogue DigiERP, DigiVisit et DigiCourrier, et démonstrations en ligne aux prospects.</li>
+                <li data-en="Designed, built, launched and optimised (SEO) digitalstation.bf.">Conception, développement, mise en ligne et SEO du site digitalstation.bf.</li>
+              </ul>
+
+            </li>
+
+            <li class="timeline-item">
+
+              <h4 class="h4 timeline-item-title" data-en="Full-Stack Software Engineer — IKA Solution">Ingénieur Logiciel Full-Stack — IKA Solution</h4>
+
+              <span data-en="July 2025 — Present">Juillet 2025 — Aujourd'hui</span>
+
+              <ul class="timeline-text timeline-bullets">
+                <li data-en="Odoo: custom modules, integration, training, and a certified e-invoicing (FEC) module connected to DataMega fiscal devices.">Odoo : modules sur mesure, intégration, formation, et module de facturation électronique certifiée (FEC) relié aux dispositifs fiscaux DataMega.</li>
+                <li data-en="Internal and quality audit platform for ONEA, and a freight business module for ILIS Cargo Shipping.">Plateforme d'audit interne et qualité pour l'ONEA et module métier de fret pour ILIS Cargo Shipping.</li>
+                <li data-en="SharePoint Online for three Coris group entities and training institutes; redesigned the IKA Solution intranet.">SharePoint Online pour trois entités du groupe Coris et des instituts de formation ; refonte de l’intranet d’IKA Solution.</li>
+                <li data-en="Ika Courrier (Maarch Courrier, SONABHY) and Ika Archive (HAGE Matériaux).">Ika Courrier (Maarch Courrier, SONABHY) et Ika Archive (HAGE Matériaux).</li>
+                <li data-en="Ika Cloud: billing, LigdiCash payments, automated e-mails, .bf EPP registrar module, WHM/WHMCS automation; contributed to Ika Drive.">Ika Cloud : facturation, paiement LigdiCash, e-mails automatiques, module registrar .bf en EPP, automatisation WHM/WHMCS ; participation à Ika Drive.</li>
+                <li data-en="Ney Waongo: key modules of the international airports’ access control, with Regula scanners and Kojak fingerprint readers.">Ney Waongo : modules clés du contrôle d’accès des aéroports internationaux, avec scanners Regula et lecteurs d’empreintes Kojak.</li>
+                <li data-en="Ika Visite: production support (SONABHY, SONATUR, Coris Bank International) and contribution to the full rebuild.">Ika Visite : support en production (SONABHY, SONATUR, Coris Bank International) et participation à la refonte complète.</li>
+                <li data-en="Migrations from LWS and OVH to Ika Cloud (ONEA, Campus Faso, ILIS Cargo).">Migrations de LWS et OVH vers Ika Cloud (ONEA, Campus Faso, ILIS Cargo).</li>
+                <li data-en="Websites (IKA Solution, ILIS Cargo, GELPAZ, SOGEMAB, Baaboulhouda TV), public tenders and client support.">Sites web (IKA Solution, ILIS Cargo, GELPAZ, SOGEMAB, Baaboulhouda TV), appels d’offres publics et support client.</li>
+              </ul>
+
+            </li>
+
+          </ol>
+
+        </section>
+
+        <section class="timeline">
+
+          <div class="title-wrapper">
+            <div class="icon-box">
+              <ion-icon name="book-outline"></ion-icon>
+            </div>
+
+            <h3 class="h3" data-en="Education">Formation</h3>
+          </div>
+
+          <ol class="timeline-list">
+
+            <li class="timeline-item">
+
+              <h4 class="h4 timeline-item-title">Lovely Professional University</h4>
+
+              <span>2020 — 2025</span>
+
+              <p class="timeline-text" data-en="Engineering degree in Computer Science &amp; Software Engineering (B.Tech Computer Science and Engineering), taught in English. Punjab, India.">
+                Diplôme d'ingénieur en informatique et génie logiciel (B.Tech Computer Science and Engineering), cursus en anglais. Punjab, Inde.
+              </p>
+
+            </li>
+
+            <li class="timeline-item">
+
+              <h4 class="h4 timeline-item-title">École Supérieure des Sciences et Technologies de l'Ingénieur (ESSTI)</h4>
+
+              <span>2019 — 2020</span>
+
+              <p class="timeline-text" data-en="Preparatory classes for engineering schools, 1st year (interrupted because of Covid-19). Rabat, Morocco.">
+                Classes préparatoires aux grandes écoles d'ingénieurs, 1re année (interrompue en raison de la Covid-19). Rabat, Maroc.
+              </p>
+
+            </li>
+
+            <li class="timeline-item">
+
+              <h4 class="h4 timeline-item-title">Groupe Scolaire Saint Viateur</h4>
+
+              <span>2019</span>
+
+              <p class="timeline-text" data-en="High school diploma (Baccalauréat). Ouagadougou, Burkina Faso.">
+                Baccalauréat. Ouagadougou, Burkina Faso.
+              </p>
+
+            </li>
+
+          </ol>
+
+        </section>
+
+        <section class="skill">
+
+          <h3 class="h3 skills-title">{{Mes compétences||My skills}}</h3>
+
+          <ul class="skills-list">
+
+            <li class="skills-item">
+              <h4 class="h5">JavaScript / TypeScript (React, Next.js, Node.js)</h4>
+              <span class="skill-level" data-level="3">{{Avancé||Advanced}}</span>
+            </li>
+
+            <li class="skills-item">
+              <h4 class="h5">PHP (Laravel, Symfony, WHMCS)</h4>
+              <span class="skill-level" data-level="3">{{Avancé||Advanced}}</span>
+            </li>
+
+            <li class="skills-item">
+              <h4 class="h5">{{Bases de données (PostgreSQL, MySQL, MongoDB)||Databases (PostgreSQL, MySQL, MongoDB)}}</h4>
+              <span class="skill-level" data-level="3">{{Avancé||Advanced}}</span>
+            </li>
+
+            <li class="skills-item">
+              <h4 class="h5">Python / Odoo / Django</h4>
+              <span class="skill-level" data-level="2">{{Confirmé||Proficient}}</span>
+            </li>
+
+            <li class="skills-item">
+              <h4 class="h5">{{DevOps &amp; hébergement (Docker, Linux, WHM/cPanel)||DevOps &amp; hosting (Docker, Linux, WHM/cPanel)}}</h4>
+              <span class="skill-level" data-level="2">{{Confirmé||Proficient}}</span>
+            </li>
+
+            <li class="skills-item">
+              <h4 class="h5">Microsoft 365 (SharePoint Online)</h4>
+              <span class="skill-level" data-level="1">{{Intermédiaire||Intermediate}}</span>
+            </li>
+
+          </ul>
+
+        </section>
+
+        <section class="references">
+
+          <h3 class="h3 section-title" data-en="Full skill set">Toutes les compétences</h3>
+
+          <div class="ref-group">
+            <h4 class="h5" data-en="Consulting &amp; project">Conseil &amp; projet</h4>
+            <ul class="tag-list"><li data-en="Requirements gathering">Recueil des besoins</li><li data-en="Audits">Audit de l’existant</li><li data-en="Proposals &amp; quotes">Propositions &amp; devis</li><li data-en="Public tenders">Appels d’offres</li><li data-en="Training">Formation</li></ul>
+          </div>
+          <div class="ref-group">
+            <h4 class="h5" data-en="ERP &amp; documents">ERP &amp; documents</h4>
+            <ul class="tag-list"><li>Odoo</li><li>FEC</li><li>SharePoint Online</li><li>Microsoft 365</li><li>Maarch Courrier</li></ul>
+          </div>
+          <div class="ref-group">
+            <h4 class="h5" data-en="Front-end">Front-end</h4>
+            <ul class="tag-list"><li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>TypeScript</li><li>React</li><li>Next.js</li><li>Angular</li><li>Tailwind CSS</li><li>Redux</li><li>Zustand</li><li>React Native</li></ul>
+          </div>
+          <div class="ref-group">
+            <h4 class="h5" data-en="Back-end">Back-end</h4>
+            <ul class="tag-list"><li>Node.js</li><li>Express</li><li>NestJS</li><li>Python</li><li>Django</li><li>PHP</li><li>Laravel</li><li>Symfony</li><li>REST API</li><li>JWT / OAuth</li><li>ORM</li></ul>
+          </div>
+          <div class="ref-group">
+            <h4 class="h5" data-en="Databases">Bases de données</h4>
+            <ul class="tag-list"><li>PostgreSQL</li><li>MySQL</li><li>MariaDB</li><li>SQLite</li><li>MongoDB</li><li>Cassandra</li><li>Redis</li><li>Firebase</li></ul>
+          </div>
+          <div class="ref-group">
+            <h4 class="h5" data-en="Hosting &amp; DevOps">Hébergement &amp; DevOps</h4>
+            <ul class="tag-list"><li>cPanel</li><li>WHM</li><li>WHMCS</li><li>EPP</li><li>DNS</li><li>SSL</li><li>VPS</li><li>Docker</li><li>Kubernetes</li><li>Git / GitHub</li><li>Sentry</li></ul>
+          </div>
+          <div class="ref-group">
+            <h4 class="h5" data-en="CMS &amp; other">CMS &amp; autres</h4>
+            <ul class="tag-list"><li>WordPress</li><li>Drupal</li><li>Joomla</li><li>Shopify</li><li>Figma</li><li>Arduino</li></ul>
+          </div>
+
+        </section>
+
+      </article>
+
+
+
+
+
+      <!--
+        - #PORTFOLIO
+      -->
+
+      <article class="portfolio" data-page="portfolio">
+
+        <header>
+          <h2 class="h2 article-title">Portfolio</h2>
+        </header>
+
+        <section class="projects">
+
+          <ul class="filter-list">
+
+            <li class="filter-item">
+              <button class="active" data-filter-btn data-filter-key="all" data-en="All">Tous</button>
+            </li>
+
+            <li class="filter-item">
+              <button data-filter-btn data-filter-key="web-development" data-en="Web development">Développement web</button>
+            </li>
+
+            <li class="filter-item">
+              <button data-filter-btn data-filter-key="erp-ms365">ERP & Microsoft 365</button>
+            </li>
+
+            <li class="filter-item">
+              <button data-filter-btn data-filter-key="sites-web" data-en="Websites">Sites web</button>
+            </li>
+
+          </ul>
+
+          <div class="project-search">
+            <ion-icon name="search-outline"></ion-icon>
+            <input type="search" class="search-input" data-project-search autocomplete="off"
+              placeholder="{{Rechercher un projet ou une technologie (Odoo, WordPress…)||Search a project or a technology (Odoo, WordPress…)}}"
+              aria-label="{{Rechercher un projet ou une technologie||Search a project or a technology}}">
+          </div>
+
+          <div class="filter-select-box">
+
+            <button class="filter-select" data-select aria-expanded="false">
+
+              <div class="select-value" data-select-value data-en="Select category">Sélectionner une catégorie</div>
+
+              <div class="select-icon">
+                <ion-icon name="chevron-down"></ion-icon>
+              </div>
+
+            </button>
+
+            <ul class="select-list">
+
+              <li class="select-item">
+                <button data-select-item data-filter-key="all" data-en="All">Tous</button>
+              </li>
+
+              <li class="select-item">
+                <button data-select-item data-filter-key="web-development" data-en="Web development">Développement web</button>
+              </li>
+
+              <li class="select-item">
+                <button data-select-item data-filter-key="erp-ms365">ERP & Microsoft 365</button>
+              </li>
+
+              <li class="select-item">
+                <button data-select-item data-filter-key="sites-web" data-en="Websites">Sites web</button>
+              </li>
+
+            </ul>
+
+          </div>
+
+          <!-- @projects -->
+
+          <p class="project-empty" data-project-empty hidden>{{Aucun projet ne correspond à cette recherche.||No project matches this search.}}</p>
+
+        </section>
+
+      </article>
+
+
+
+
+
+
+      <!--
+        - #CONTACT
+      -->
+
+      <article class="contact" data-page="contact">
+
+        <header>
+          <h2 class="h2 article-title">Contact</h2>
+        </header>
+
+        <section class="mapbox" data-mapbox>
+          <figure>
+            <iframe
+              src="https://www.google.com/maps?q=Ouagadougou%2C%20Burkina%20Faso&output=embed"
+              width="400" height="300" loading="lazy" title="{{Carte de Ouagadougou, Burkina Faso||Map of Ouagadougou, Burkina Faso}}" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          </figure>
+        </section>
+
+        <section class="contact-direct">
+
+          <h3 class="h3 form-title">{{Me contacter||Get in touch}}</h3>
+
+          <p class="contact-lead">{{Un projet, une question, une opportunité ? Écrivez-moi ou appelez-moi directement.||A project, a question, an opportunity? Write to me or call me directly.}}</p>
+
+          <ul class="contact-cards">
+
+            <li class="contact-card">
+              <a class="contact-card-main" href="mailto:{{$email}}">
+                <div class="icon-box"><ion-icon name="mail-outline"></ion-icon></div>
+                <div class="contact-card-text">
+                  <p class="contact-title">Email</p>
+                  <p class="contact-value">{{$email}}</p>
+                </div>
+              </a>
+              <button type="button" class="copy-btn" data-copy="{{$email}}" aria-label="{{Copier||Copy}}"><ion-icon name="copy-outline"></ion-icon></button>
+            </li>
+
+            <li class="contact-card">
+              <a class="contact-card-main" href="tel:{{$phone}}">
+                <div class="icon-box"><ion-icon name="call-outline"></ion-icon></div>
+                <div class="contact-card-text">
+                  <p class="contact-title">{{Téléphone||Phone}}</p>
+                  <p class="contact-value">{{$phoneDisplay}}</p>
+                </div>
+              </a>
+              <button type="button" class="copy-btn" data-copy="{{$phone}}" aria-label="{{Copier||Copy}}"><ion-icon name="copy-outline"></ion-icon></button>
+            </li>
+
+            <li class="contact-card">
+              <a class="contact-card-main" href="https://wa.me/{{$whatsapp}}" target="_blank" rel="noopener">
+                <div class="icon-box"><ion-icon name="logo-whatsapp"></ion-icon></div>
+                <div class="contact-card-text">
+                  <p class="contact-title">WhatsApp</p>
+                  <p class="contact-value">{{Discuter sur WhatsApp||Chat on WhatsApp}}</p>
+                </div>
+              </a>
+            </li>
+            <!-- @if facebook -->
+            <li class="contact-card">
+              <a class="contact-card-main" href="{{$facebook}}" target="_blank" rel="noopener">
+                <div class="icon-box"><ion-icon name="logo-facebook"></ion-icon></div>
+                <div class="contact-card-text">
+                  <p class="contact-title">Facebook</p>
+                  <p class="contact-value">{{Me suivre sur Facebook||Follow me on Facebook}}</p>
+                </div>
+              </a>
+            </li>
+            <!-- @endif -->
+          </ul>
+
+        </section>
+
+      </article>
+
+    </div>
+
+  </main>
+
+
+
+
+
+
+  <dialog class="project-modal" data-project-modal aria-label="{{Détail du projet||Project details}}">
+    <button type="button" class="modal-close-btn" data-modal-close aria-label="{{Fermer||Close}}"><ion-icon name="close-outline"></ion-icon></button>
+    <div class="project-modal-body" data-modal-body></div>
+  </dialog>
+
+  <div class="toast" data-toast role="status" aria-live="polite" data-copied="{{Copié dans le presse-papiers||Copied to clipboard}}"></div>
+
+  <script src="./assets/js/script.js{{$jsv}}" defer></script>
+
+</body>
+
+</html>

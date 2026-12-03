@@ -1,0 +1,496 @@
+{
+  "baseUrl": "https://fiama226.github.io",
+  "name": "KABORE Landry",
+  "fullName": "KABORE Pawendtaore Landry",
+  "contact": {
+    "email": "landrykabore70719366@gmail.com",
+    "phone": "+22670719366",
+    "phoneDisplay": "+226 70 71 93 66",
+    "whatsapp": "22670719366",
+    "facebook": "",
+    "github": "https://github.com/Fiama226",
+    "linkedin": "https://www.linkedin.com/in/kaborelandry/"
+  },
+  "seo": {
+    "fr": {
+      "title": "KABORE Landry — Ingénieur Full-Stack & Consultant Odoo, SharePoint, Cloud | Ouagadougou",
+      "description": "Ingénieur logiciel full-stack et consultant en solutions numériques à Ouagadougou : ERP Odoo, facturation électronique certifiée, SharePoint Online, hébergement souverain et applications métier sur mesure.",
+      "jobTitle": "Ingénieur logiciel full-stack et consultant en solutions numériques"
+    },
+    "en": {
+      "title": "KABORE Landry — Full-Stack Engineer & Odoo, SharePoint, Cloud Consultant | Ouagadougou",
+      "description": "Full-stack software engineer and digital solutions consultant based in Ouagadougou: Odoo ERP, certified e-invoicing, SharePoint Online, sovereign hosting and custom business applications.",
+      "jobTitle": "Full-stack software engineer and digital solutions consultant"
+    }
+  },
+  "tech": [
+    { "name": "JavaScript", "icon": "javascript" },
+    { "name": "TypeScript", "icon": "typescript" },
+    { "name": "React", "icon": "react" },
+    { "name": "Next.js", "icon": "nextjs" },
+    { "name": "Angular", "icon": "angular" },
+    { "name": "Tailwind CSS", "icon": "tailwind" },
+    { "name": "Redux", "icon": "redux" },
+    { "name": "Node.js", "icon": "nodejs" },
+    { "name": "NestJS", "icon": "nestjs" },
+    { "name": "PHP", "icon": "php" },
+    { "name": "Laravel", "icon": "laravel" },
+    { "name": "Symfony", "icon": "symfony" },
+    { "name": "Python", "icon": "python" },
+    { "name": "Django", "icon": "django" },
+    { "name": "Odoo", "icon": "odoo" },
+    { "name": "SharePoint", "icon": "sharepoint" },
+    { "name": "PostgreSQL", "icon": "postgresql" },
+    { "name": "MySQL", "icon": "mysql" },
+    { "name": "MongoDB", "icon": "mongodb" },
+    { "name": "Redis", "icon": "redis" },
+    { "name": "Firebase", "icon": "firebase" },
+    { "name": "Docker", "icon": "docker" },
+    { "name": "Kubernetes", "icon": "kubernetes" },
+    { "name": "Linux", "icon": "linux" },
+    { "name": "cPanel / WHM", "icon": "cpanel" },
+    { "name": "Git", "icon": "git" },
+    { "name": "WordPress", "icon": "wordpress" },
+    { "name": "Figma", "icon": "figma" }
+  ],
+  "clientGroups": [
+    {
+      "fr": "Banque & finance",
+      "en": "Banking & finance",
+      "clients": [
+        { "name": "Coris Bank International", "logo": "coris-bank" },
+        { "name": "Coris Méso Finance", "logo": "coris-meso-finance" },
+        { "name": "Coris Baraka", "logo": "coris-baraka" }
+      ]
+    },
+    {
+      "fr": "Sociétés d’État & secteur public",
+      "en": "State-owned companies & public sector",
+      "clients": [
+        { "name": "ONEA", "logo": "onea" },
+        { "name": "SONABHY", "logo": "sonabhy" },
+        { "name": "SONATUR", "logo": "sonatur" },
+        { "name": "SOGEMAB", "logo": "sogemab" },
+        { "name": "Aéroports de Ouagadougou & Bobo-Dioulasso", "nameEn": "Ouagadougou & Bobo-Dioulasso airports", "logo": "aeroport-ouagadougou" }
+      ]
+    },
+    {
+      "fr": "Industrie, logistique & immobilier",
+      "en": "Industry, logistics & real estate",
+      "clients": [
+        { "name": "HAGE Matériaux", "logo": "hage-materiaux" },
+        { "name": "ILIS Cargo Shipping", "logo": "ilis-cargo" },
+        { "name": "GELPAZ", "logo": "gelpaz" }
+      ]
+    },
+    {
+      "fr": "Enseignement & formation",
+      "en": "Education & training",
+      "clients": [
+        { "name": "Campus Faso", "logo": "campus-faso" },
+        { "name": "Business Builder International", "logo": "business-builder-international" }
+      ]
+    }
+  ],
+  "categories": {
+    "web-development": { "fr": "Développement web", "en": "Web development" },
+    "erp-ms365": { "fr": "ERP & Microsoft 365", "en": "ERP & Microsoft 365" },
+    "sites-web": { "fr": "Sites web", "en": "Websites" }
+  },
+  "tagsEn": {
+    "Cloud souverain": "Sovereign cloud",
+    "Stockage": "Storage",
+    "Sauvegarde": "Backup",
+    "Contrôle d'accès": "Access control",
+    "Biométrie": "Biometrics",
+    "Temps réel": "Real time",
+    "Gestion des visiteurs": "Visitor management",
+    "Base de données": "Database",
+    "Support en production": "Production support",
+    "Audit interne": "Internal audit",
+    "Audit qualité": "Quality audit",
+    "Traçabilité": "Traceability",
+    "Facturation électronique": "E-invoicing",
+    "Fret": "Freight",
+    "Rapports": "Reports",
+    "Droits d'accès": "Access rights",
+    "Numérisation": "Scanning",
+    "Rôles": "Roles",
+    "Archivage électronique": "Electronic archiving",
+    "Indexation": "Indexing",
+    "Recherche": "Search",
+    "Site vitrine": "Showcase website",
+    "Thème sur mesure": "Custom theme",
+    "Refonte": "Redesign",
+    "Marché public": "Public tender",
+    "Site institutionnel": "Corporate website",
+    "Immobilier": "Real estate"
+  },
+  "projects": [
+    {
+      "slug": "ika-cloud",
+      "category": "web-development",
+      "image": "site-ikacloud.webp",
+      "url": "https://www.ikacloud.bf",
+      "client": "IKA Solution",
+      "tags": ["PHP", "WHMCS", "WHM / cPanel", "EPP", "LigdiCash", "VPS", "SSL"],
+      "fr": {
+        "title": "Ika Cloud — Plateforme d'hébergement nationale",
+        "context": "Ika Cloud est la première plateforme d'hébergement locale du Burkina Faso ouverte au public. Elle devait vendre et livrer en ligne, sans intervention manuelle, des noms de domaine, de l'hébergement web, des VPS, des e-mails professionnels et des certificats SSL.",
+        "role": "Développeur full-stack : fonctionnalités front-end et back-end, intégrations et infrastructure.",
+        "solution": "Système de facturation, paiement en ligne par la passerelle locale LigdiCash et e-mails de notification automatiques. Module registrar sur mesure pour WHMCS, qui dialogue directement avec le registre des domaines .bf par le protocole EPP. Connexion de WHM et WHMCS pour créer automatiquement domaines, hébergements, VPS et certificats SSL, et mise en place d'un programme revendeur.",
+        "result": "Les clients enregistrent et renouvellent leur domaine .bf, paient et reçoivent leur service en ligne, sans intervention manuelle. Leurs données restent hébergées au Burkina Faso."
+      },
+      "en": {
+        "title": "Ika Cloud — National Hosting Platform",
+        "context": "Ika Cloud is the first local hosting platform in Burkina Faso open to the public. It had to sell and deliver domain names, web hosting, VPS, business e-mail and SSL certificates online, with no manual step.",
+        "role": "Full-stack developer: front-end and back-end features, integrations and infrastructure.",
+        "solution": "Billing system, online payment through the local LigdiCash gateway and automated notification e-mails. Custom WHMCS registrar module that talks directly to the .bf domain registry over EPP. WHM and WHMCS connected to provision domains, hosting, VPS and SSL certificates automatically, plus a reseller programme.",
+        "result": "Customers register and renew their .bf domain, pay and receive their service online with no manual step. Their data stays hosted in Burkina Faso."
+      }
+    },
+    {
+      "slug": "ika-drive",
+      "category": "web-development",
+      "image": "site-ikadrive.webp",
+      "url": "https://ikadrive.ikacloud.bf",
+      "client": "IKA Solution",
+      "tags": ["Cloud souverain", "Stockage", "Sauvegarde"],
+      "fr": {
+        "title": "Ika Drive — Stockage cloud souverain",
+        "context": "Les particuliers et les entreprises du Burkina Faso qui veulent savoir où leurs fichiers sont conservés n'avaient pas d'alternative locale aux grands services de stockage étrangers.",
+        "role": "Membre de l'équipe de développement.",
+        "solution": "Une solution de stockage et de sauvegarde de fichiers hébergée dans un cloud local, rattachée à la plateforme Ika Cloud.",
+        "result": "Une alternative locale et souveraine : les fichiers sont stockés et sauvegardés au Burkina Faso."
+      },
+      "en": {
+        "title": "Ika Drive — Sovereign Cloud Storage",
+        "context": "Individuals and businesses in Burkina Faso who want to know where their files are kept had no local alternative to the large foreign storage services.",
+        "role": "Member of the development team.",
+        "solution": "A file storage and backup solution hosted in a local cloud, attached to the Ika Cloud platform.",
+        "result": "A local, sovereign alternative: files are stored and backed up in Burkina Faso."
+      }
+    },
+    {
+      "slug": "ney-waongo",
+      "category": "web-development",
+      "image": "logos/ney-waongo.svg",
+      "client": "Aéroports internationaux du Burkina Faso",
+      "tags": ["Contrôle d'accès", "Biométrie", "Regula", "Kojak (Integrated Biometrics)", "Temps réel"],
+      "fr": {
+        "title": "Ney Waongo — Contrôle d'accès aéroportuaire",
+        "context": "Les aéroports internationaux de Ouagadougou et de Bobo-Dioulasso avaient besoin d'un système de pré-enregistrement et de contrôle d'accès pour fluidifier le traitement des passagers et renforcer la sécurité.",
+        "role": "Développement de modules clés et intégration des périphériques.",
+        "solution": "Intégration des scanners de documents Regula et des lecteurs d'empreintes digitales Kojak d'Integrated Biometrics, pour une vérification biométrique sécurisée et en temps réel.",
+        "result": "Le système est déployé dans les deux aéroports internationaux du pays."
+      },
+      "en": {
+        "title": "Ney Waongo — Airport Access Control",
+        "context": "The international airports of Ouagadougou and Bobo-Dioulasso needed a pre-registration and access-control system to speed up passenger processing and strengthen security.",
+        "role": "Development of key modules and device integration.",
+        "solution": "Integration of Regula document scanners and Kojak fingerprint readers from Integrated Biometrics, for secure, real-time biometric verification.",
+        "result": "The system is deployed in the country's two international airports."
+      }
+    },
+    {
+      "slug": "ika-visite",
+      "category": "web-development",
+      "image": "logos/ika-visite.svg",
+      "client": "SONABHY · SONATUR · Coris Bank International",
+      "tags": ["Gestion des visiteurs", "UX/UI", "Base de données", "Support en production"],
+      "fr": {
+        "title": "Ika Visite — Gestion des visiteurs",
+        "context": "Ika Visite identifie les visiteurs et suit les entrées et sorties dans de grandes organisations nationales. Sur ces sites sensibles, l'application doit rester disponible en continu, et les clients rencontraient des problèmes de synchronisation.",
+        "role": "Débogage et support en production, puis participation à la refonte complète.",
+        "solution": "Refonte sur toute la chaîne : conception, design UX/UI, base de données, tests, déploiement et mise en production. Nouveau design, nouvelles fonctionnalités et correction des problèmes de synchronisation.",
+        "result": "La solution est en production à la SONABHY, à la SONATUR et chez Coris Bank International."
+      },
+      "en": {
+        "title": "Ika Visite — Visitor Management",
+        "context": "Ika Visite identifies visitors and tracks entries and exits in large national organisations. On these sensitive sites the application must stay available around the clock, and customers were facing synchronisation problems.",
+        "role": "Production debugging and support, then contribution to the full rebuild.",
+        "solution": "End-to-end rebuild: design, UX/UI, database, testing, deployment and go-live. New design, new features and the synchronisation problems fixed.",
+        "result": "The solution runs in production at SONABHY, SONATUR and Coris Bank International."
+      }
+    },
+    {
+      "slug": "onea-audit",
+      "category": "erp-ms365",
+      "image": "logos/onea-audit.svg",
+      "client": "ONEA",
+      "tags": ["Audit interne", "Audit qualité", "ISO 9001", "Workflows", "Traçabilité"],
+      "fr": {
+        "title": "ONEA — Plateforme d'audit interne et qualité",
+        "context": "L'ONEA, l'entreprise publique de l'eau, est engagée de longue date dans une démarche qualité ISO 9001. Ses audits internes et qualité reposaient sur des circuits papier.",
+        "role": "Conception et développement de la plateforme.",
+        "solution": "Une plateforme interne où les équipes d'audit établissent leur programme annuel et planifient leurs missions. Auditeurs, audités, responsables d'audit et direction interagissent sur chaque mission dans le même outil.",
+        "result": "Les circuits papier sont remplacés par un système structuré, où chaque action est tracée."
+      },
+      "en": {
+        "title": "ONEA — Internal & Quality Audit Platform",
+        "context": "ONEA, the public water utility, has long followed an ISO 9001 quality approach. Its internal and quality audits relied on paper workflows.",
+        "role": "Design and development of the platform.",
+        "solution": "An internal platform where audit teams build their annual programme and plan their missions. Auditors, auditees, audit managers and management work on each mission in the same tool.",
+        "result": "Paper workflows are replaced by a structured system in which every action is traced."
+      }
+    },
+    {
+      "slug": "fec-odoo",
+      "category": "erp-ms365",
+      "image": "logos/fec.svg",
+      "client": "IKA Solution",
+      "tags": ["Odoo", "Python", "Facturation électronique", "DataMega", "DGI"],
+      "fr": {
+        "title": "Facturation électronique certifiée (Odoo)",
+        "context": "La facture électronique certifiée (FEC) est devenue obligatoire au Burkina Faso. Les entreprises qui facturent dans Odoo doivent faire passer leurs factures par les dispositifs fiscaux délivrés par la Direction générale des impôts.",
+        "role": "Développement du module Odoo.",
+        "solution": "Un module de facturation électronique pour Odoo, qui dialogue avec les dispositifs fiscaux DataMega : Fiscal Cash Register, Smart Fiscal POS Terminal et Mini Portable Fiscal Cash Register.",
+        "result": "IKA Solution a engagé la procédure de certification du module auprès de la DGI."
+      },
+      "en": {
+        "title": "Certified E-Invoicing (Odoo)",
+        "context": "Certified electronic invoicing (FEC) has become mandatory in Burkina Faso. Companies that invoice in Odoo must route their invoices through the fiscal devices issued by the tax authority (DGI).",
+        "role": "Development of the Odoo module.",
+        "solution": "An e-invoicing module for Odoo that talks to DataMega fiscal devices: Fiscal Cash Register, Smart Fiscal POS Terminal and Mini Portable Fiscal Cash Register.",
+        "result": "IKA Solution has started the certification procedure for the module with the DGI."
+      }
+    },
+    {
+      "slug": "ilis-odoo",
+      "category": "erp-ms365",
+      "image": "logos/ilis-odoo.svg",
+      "client": "ILIS Cargo Shipping",
+      "tags": ["Odoo", "Python", "Fret", "Rapports"],
+      "fr": {
+        "title": "ILIS Cargo — Module métier Odoo",
+        "context": "ILIS Cargo Shipping, entreprise burkinabè de fret, suivait chaque client dans un dossier papier.",
+        "role": "Recueil des besoins, conception et développement du module.",
+        "solution": "Un module Odoo calqué sur le métier du fret : calcul des coûts, dépenses, poids utiles, stockage, rapports, et un modèle « dossier » par client.",
+        "result": "Le dossier numérique remplace le dossier papier de chaque client, et l'équipe dispose de rapports fiables."
+      },
+      "en": {
+        "title": "ILIS Cargo — Custom Odoo Module",
+        "context": "ILIS Cargo Shipping, a Burkinabe freight company, tracked each customer in a paper file.",
+        "role": "Requirements gathering, design and development of the module.",
+        "solution": "An Odoo module modelled on the freight business: cost calculation, expenses, chargeable weight, storage, reports and a per-customer “file” model.",
+        "result": "The digital file replaces each customer's paper file, and the team works from reliable reports."
+      }
+    },
+    {
+      "slug": "sharepoint-coris",
+      "category": "erp-ms365",
+      "image": "logos/sharepoint.svg",
+      "client": "Groupe Coris · Business Builder International · IKA Solution",
+      "tags": ["SharePoint Online", "Microsoft 365", "Intranet", "Workflows", "Droits d'accès"],
+      "fr": {
+        "title": "SharePoint Online — Groupe Coris & intranet IKA",
+        "context": "Trois entités du groupe Coris (Coris Bank, Coris Méso Finance, Coris Baraka) et des instituts de formation avaient besoin d'espaces documentaires structurés. L'intranet d'IKA Solution, lui, était peu utilisé.",
+        "role": "Déploiement, configuration et support ; pilotage de la refonte de l'intranet IKA.",
+        "solution": "Sites, bibliothèques de documents et droits d'accès pour chaque entité. Pour l'intranet IKA : nouvelle architecture de l'information, ergonomie revue et workflows personnalisés pour les processus métier.",
+        "result": "Les équipes clientes sont accompagnées en support, et les collaborateurs d'IKA Solution ont adopté l'intranet plus largement."
+      },
+      "en": {
+        "title": "SharePoint Online — Coris Group & IKA Intranet",
+        "context": "Three Coris group entities (Coris Bank, Coris Méso Finance, Coris Baraka) and training institutes needed structured document spaces. IKA Solution's own intranet was little used.",
+        "role": "Deployment, configuration and support; lead on the IKA intranet redesign.",
+        "solution": "Sites, document libraries and access rights for each entity. For the IKA intranet: new information architecture, reworked usability and custom workflows for business processes.",
+        "result": "Client teams are supported day to day, and IKA Solution staff adopted the intranet more widely."
+      }
+    },
+    {
+      "slug": "ika-courrier",
+      "category": "erp-ms365",
+      "image": "logos/ika-courrier.svg",
+      "client": "SONABHY",
+      "tags": ["Maarch Courrier", "PHP", "Workflows", "Numérisation", "Rôles"],
+      "fr": {
+        "title": "Ika Courrier — Gestion du courrier (SONABHY)",
+        "context": "La SONABHY, la société d'État des hydrocarbures, gère un volume important de courrier qui circule entre ses services.",
+        "role": "Travail sur la solution Ika Courrier d'IKA Solution.",
+        "solution": "Une solution construite sur le logiciel libre Maarch Courrier : le courrier est enregistré et numérisé, puis il circule entre les services selon des workflows paramétrables, avec une gestion fine des utilisateurs et des rôles.",
+        "result": "La solution est utilisée à la SONABHY."
+      },
+      "en": {
+        "title": "Ika Courrier — Mail Management (SONABHY)",
+        "context": "SONABHY, the state-owned hydrocarbons company, handles a large volume of mail moving between its departments.",
+        "role": "Work on IKA Solution's Ika Courrier product.",
+        "solution": "A solution built on the open-source Maarch Courrier: mail is registered and scanned, then routed between departments through configurable workflows, with fine-grained users and roles.",
+        "result": "The solution is in use at SONABHY."
+      }
+    },
+    {
+      "slug": "ika-archive",
+      "category": "erp-ms365",
+      "image": "logos/ika-archive.svg",
+      "client": "HAGE Matériaux",
+      "tags": ["Archivage électronique", "Indexation", "Recherche", "Droits d'accès"],
+      "fr": {
+        "title": "Ika Archive — Archivage électronique (HAGE)",
+        "context": "HAGE Matériaux, grand nom de l'acier et des matériaux de construction au Burkina Faso, devait classer et retrouver rapidement ses documents.",
+        "role": "Travail sur la solution Ika Archive d'IKA Solution.",
+        "solution": "Les documents sont classés, indexés et conservés. Les accès sont contrôlés selon le profil de chaque utilisateur.",
+        "result": "Un document se retrouve en quelques secondes grâce aux filtres de recherche."
+      },
+      "en": {
+        "title": "Ika Archive — Electronic Archiving (HAGE)",
+        "context": "HAGE Matériaux, a leading name in steel and building materials in Burkina Faso, needed to file its documents and find them quickly.",
+        "role": "Work on IKA Solution's Ika Archive product.",
+        "solution": "Documents are filed, indexed and preserved. Access is controlled according to each user's profile.",
+        "result": "A document is found in seconds using the search filters."
+      }
+    },
+    {
+      "slug": "migrations-cloud",
+      "category": "web-development",
+      "image": "logos/migration.svg",
+      "client": "ONEA · Campus Faso · ILIS Cargo",
+      "tags": ["Migration", "cPanel / WHM", "DNS", "E-mail", "LWS", "OVH"],
+      "fr": {
+        "title": "Migrations cloud vers Ika Cloud",
+        "context": "Plusieurs structures hébergeaient leurs applications métier, leurs sites web et leurs messageries chez des hébergeurs internationaux (LWS, OVH). Les clients publics ont des exigences de souveraineté sur leurs données.",
+        "role": "Direction des migrations de bout en bout.",
+        "solution": "Chaque bascule est préparée avec le client (inventaire, calendrier, tests), puis suivie à ses côtés pour limiter les interruptions de service et garantir l'intégrité des données.",
+        "result": "Les sites répondent plus vite et les données restent au Burkina Faso."
+      },
+      "en": {
+        "title": "Cloud Migrations to Ika Cloud",
+        "context": "Several organisations hosted their business applications, websites and mailboxes with international providers (LWS, OVH). Public-sector clients have sovereignty requirements for their data.",
+        "role": "End-to-end lead on the migrations.",
+        "solution": "Each cut-over is prepared with the client (inventory, schedule, tests), then followed alongside them to limit downtime and guarantee data integrity.",
+        "result": "Sites respond faster and the data stays in Burkina Faso."
+      }
+    },
+    {
+      "slug": "digital-station",
+      "category": "sites-web",
+      "image": "site-digitalstation.webp",
+      "url": "https://www.digitalstation.bf",
+      "client": "Digital Station",
+      "tags": ["Site vitrine", "SEO", "UI/UX"],
+      "fr": {
+        "title": "Digital Station — Site professionnel & SEO",
+        "context": "Digital Station, société de services et d'ingénierie informatique, avait besoin d'un site qui présente ses 11 pôles de services et ses 12 secteurs d'activité.",
+        "role": "Conception, développement, mise en ligne et référencement.",
+        "solution": "Un site professionnel conçu et développé de bout en bout, puis configuré pour le référencement naturel (SEO).",
+        "result": "Le site est en ligne sur digitalstation.bf."
+      },
+      "en": {
+        "title": "Digital Station — Corporate Website & SEO",
+        "context": "Digital Station, an IT services and engineering company, needed a website presenting its 11 service lines and 12 business sectors.",
+        "role": "Design, development, launch and SEO.",
+        "solution": "A corporate website designed and built end to end, then configured for search engine optimisation.",
+        "result": "The site is live at digitalstation.bf."
+      }
+    },
+    {
+      "slug": "ika-solution-site",
+      "category": "sites-web",
+      "image": "site-ikasolution.webp",
+      "url": "https://ikasolution.bf",
+      "client": "IKA Solution",
+      "tags": ["WordPress", "PHP", "Thème sur mesure", "UI/UX"],
+      "fr": {
+        "title": "IKA Solution — Site institutionnel WordPress",
+        "context": "IKA Solution voulait un site officiel fidèle à ses maquettes, que ses équipes non techniques puissent mettre à jour elles-mêmes.",
+        "role": "Développement du site.",
+        "solution": "Les maquettes UI/UX sur mesure ont été transformées en un thème WordPress modulaire et maintenable.",
+        "result": "Les équipes non techniques mettent le site à jour en toute autonomie."
+      },
+      "en": {
+        "title": "IKA Solution — WordPress Corporate Website",
+        "context": "IKA Solution wanted an official website faithful to its mock-ups, which its non-technical teams could update themselves.",
+        "role": "Development of the website.",
+        "solution": "The custom UI/UX mock-ups were turned into a modular, maintainable WordPress theme.",
+        "result": "Non-technical teams update the site on their own."
+      }
+    },
+    {
+      "slug": "ilis-cargo-site",
+      "category": "sites-web",
+      "image": "site-iliscargo.webp",
+      "url": "https://iliscargoshipping.bf",
+      "client": "ILIS Cargo Shipping",
+      "tags": ["WordPress", "Thème sur mesure", "Site vitrine"],
+      "fr": {
+        "title": "ILIS Cargo Shipping — Site institutionnel",
+        "context": "ILIS Cargo Shipping, entreprise de fret, avait besoin d'un site institutionnel pour présenter ses services.",
+        "role": "Design, développement et déploiement.",
+        "solution": "Un site réalisé sur le même principe que celui d'IKA Solution : un thème WordPress sur mesure, modulaire et maintenable.",
+        "result": "Le site est en ligne sur iliscargoshipping.bf."
+      },
+      "en": {
+        "title": "ILIS Cargo Shipping — Corporate Website",
+        "context": "ILIS Cargo Shipping, a freight company, needed a corporate website to present its services.",
+        "role": "Design, development and deployment.",
+        "solution": "A site built on the same principle as IKA Solution's: a custom, modular and maintainable WordPress theme.",
+        "result": "The site is live at iliscargoshipping.bf."
+      }
+    },
+    {
+      "slug": "sogemab",
+      "category": "sites-web",
+      "image": "site-sogemab.webp",
+      "url": "https://sogemab.bf",
+      "client": "SOGEMAB",
+      "tags": ["Refonte", "Marché public", "Site institutionnel"],
+      "fr": {
+        "title": "SOGEMAB — Refonte complète du site",
+        "context": "La SOGEMAB, société d'État, a lancé la refonte complète de son site web dans le cadre d'un marché public.",
+        "role": "Gestion de la réponse à l'appel d'offres et coordination de la livraison.",
+        "solution": "Réponse à la procédure d'appel d'offres, puis coordination du projet de refonte jusqu'à la livraison.",
+        "result": "Le nouveau site est en ligne sur sogemab.bf."
+      },
+      "en": {
+        "title": "SOGEMAB — Full Website Redesign",
+        "context": "SOGEMAB, a state-owned company, launched a full redesign of its website through a public tender.",
+        "role": "Management of the tender response and coordination of delivery.",
+        "solution": "Response to the tender procedure, then coordination of the redesign project through to delivery.",
+        "result": "The new site is live at sogemab.bf."
+      }
+    },
+    {
+      "slug": "gelpaz",
+      "category": "sites-web",
+      "image": "site-gelpaz.webp",
+      "url": "https://gelpaz.com",
+      "client": "GELPAZ",
+      "tags": ["WordPress", "Immobilier", "Site vitrine"],
+      "fr": {
+        "title": "GELPAZ — Site immobilier",
+        "context": "GELPAZ, société immobilière, avait besoin d'un site pour présenter son offre.",
+        "role": "Design, développement et déploiement.",
+        "solution": "Un site réalisé sur le même principe que celui d'IKA Solution : un thème WordPress sur mesure, modulaire et maintenable.",
+        "result": "Le site est en ligne sur gelpaz.com."
+      },
+      "en": {
+        "title": "GELPAZ — Real Estate Website",
+        "context": "GELPAZ, a real estate company, needed a website to present its offer.",
+        "role": "Design, development and deployment.",
+        "solution": "A site built on the same principle as IKA Solution's: a custom, modular and maintainable WordPress theme.",
+        "result": "The site is live at gelpaz.com."
+      }
+    },
+    {
+      "slug": "baaboulhouda-tv",
+      "category": "sites-web",
+      "image": "site-baaboulhouda.webp",
+      "url": "https://test.baaboulhoudatv.bf",
+      "client": "Baaboulhouda TV",
+      "tags": ["WordPress", "Web TV", "Radio", "Streaming"],
+      "fr": {
+        "title": "Baaboulhouda TV — Web TV & radio (en test)",
+        "context": "Baaboulhouda TV voulait diffuser sa télévision et sa radio sur le web.",
+        "role": "Design, développement et déploiement.",
+        "solution": "Un site de web TV et de radio, réalisé sur le même principe que les autres sites institutionnels.",
+        "result": "Le site est en phase de test."
+      },
+      "en": {
+        "title": "Baaboulhouda TV — Web TV & Radio (testing)",
+        "context": "Baaboulhouda TV wanted to broadcast its television and radio on the web.",
+        "role": "Design, development and deployment.",
+        "solution": "A web TV and radio site, built on the same principle as the other corporate sites.",
+        "result": "The site is in its testing phase."
+      }
+    }
+  ]
+}

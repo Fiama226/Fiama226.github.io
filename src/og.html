@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="fr">
+<!--
+  Source de l'image d'aperçu de partage (1200 x 630). Pour la régénérer :
+  chrome --headless --hide-scrollbars --window-size=1200,630 --screenshot=og.png src/og.html
+  puis convertir og.png en assets/images/og-image.jpg
+-->
+<head>
+  <meta charset="UTF-8">
+  <style>
+    @font-face { font-family: "Poppins"; font-weight: 400; src: url("../assets/fonts/poppins-400.woff2") format("woff2"); }
+    @font-face { font-family: "Poppins"; font-weight: 500; src: url("../assets/fonts/poppins-500.woff2") format("woff2"); }
+    @font-face { font-family: "Poppins"; font-weight: 600; src: url("../assets/fonts/poppins-600.woff2") format("woff2"); }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { width: 1200px; height: 630px; overflow: hidden; background: hsl(0, 0%, 7%); font-family: "Poppins", sans-serif; color: hsl(0, 0%, 98%); display: flex; align-items: center; padding: 0 80px; gap: 64px; }
+    img { width: 300px; height: 300px; border-radius: 48px; border: 1px solid hsl(0, 0%, 22%); flex-shrink: 0; }
+    .bar { width: 64px; height: 7px; border-radius: 7px; background: hsl(45, 100%, 72%); margin: 22px 0 26px; }
+    h1 { font-size: 68px; font-weight: 600; letter-spacing: -1px; line-height: 1.1; }
+    .role { font-size: 32px; font-weight: 500; color: hsl(45, 100%, 72%); line-height: 1.3; }
+    .tags { margin-top: 22px; font-size: 25px; color: hsl(0, 0%, 84%); line-height: 1.5; }
+    .place { margin-top: 26px; font-size: 22px; color: hsla(0, 0%, 84%, 0.7); }
+  </style>
+</head>
+
+<body>
+  <img src="../assets/images/avatar-512.jpg" alt="">
+  <div>
+    <h1>KABORE Landry</h1>
+    <div class="bar"></div>
+    <p class="role">Ingénieur Full-Stack · Consultant</p>
+    <p class="tags">Odoo · SharePoint · Cloud souverain<br>Applications métier sur mesure</p>
+    <p class="place">Ouagadougou, Burkina Faso</p>
+  </div>
+</body>
+
+</html>

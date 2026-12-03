@@ -1,159 +1,255 @@
 'use strict';
 
+(function () {
+
+  const $ = (sel, root = document) => root.querySelector(sel);
+  const $$ = (sel, root = document) => Array.from(root.querySelectorAll(sel));
+  const html = document.documentElement;
+
+  const store = {
+    get(key) { try { return localStorage.getItem(key); } catch (e) { return null; } },
+    set(key, value) { try { localStorage.setItem(key, value); } catch (e) { /* stockage indisponible */ } }
+  };
+
+  // même normalisation que build.mjs : sans accents, en minuscules
+  const plain = (text) => text.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().trim();
 
 
-// element toggle function
-const elementToggleFunc = function (elem) { elem.classList.toggle("active"); }
 
+  /* ---------- barre latérale (mobile) ---------- */
 
+  const sidebar = $('[data-sidebar]');
+  const sidebarBtn = $('[data-sidebar-btn]');
 
-// sidebar variables
-const sidebar = document.querySelector("[data-sidebar]");
-const sidebarBtn = document.querySelector("[data-sidebar-btn]");
-
-// sidebar toggle functionality for mobile
-sidebarBtn.addEventListener("click", function () { elementToggleFunc(sidebar); });
-
-
-
-// testimonials variables
-const testimonialsItem = document.querySelectorAll("[data-testimonials-item]");
-const modalContainer = document.querySelector("[data-modal-container]");
-const modalCloseBtn = document.querySelector("[data-modal-close-btn]");
-const overlay = document.querySelector("[data-overlay]");
-
-// modal variable
-const modalImg = document.querySelector("[data-modal-img]");
-const modalTitle = document.querySelector("[data-modal-title]");
-const modalText = document.querySelector("[data-modal-text]");
-
-// modal toggle function
-const testimonialsModalFunc = function () {
-  modalContainer.classList.toggle("active");
-  overlay.classList.toggle("active");
-}
-
-// add click event to all modal items
-for (let i = 0; i < testimonialsItem.length; i++) {
-
-  testimonialsItem[i].addEventListener("click", function () {
-
-    modalImg.src = this.querySelector("[data-testimonials-avatar]").src;
-    modalImg.alt = this.querySelector("[data-testimonials-avatar]").alt;
-    modalTitle.innerHTML = this.querySelector("[data-testimonials-title]").innerHTML;
-    modalText.innerHTML = this.querySelector("[data-testimonials-text]").innerHTML;
-
-    testimonialsModalFunc();
-
+  sidebarBtn.addEventListener('click', function () {
+    const open = sidebar.classList.toggle('active');
+    sidebarBtn.setAttribute('aria-expanded', String(open));
   });
 
-}
-
-// add click event to modal close button
-modalCloseBtn.addEventListener("click", testimonialsModalFunc);
-overlay.addEventListener("click", testimonialsModalFunc);
 
 
+  /* ---------- thème clair / sombre ---------- */
 
-// custom select variables
-const select = document.querySelector("[data-select]");
-const selectItems = document.querySelectorAll("[data-select-item]");
-const selectValue = document.querySelector("[data-selecct-value]");
-const filterBtn = document.querySelectorAll("[data-filter-btn]");
+  const themeMeta = $('meta[name="theme-color"]');
+  const syncThemeMeta = () => themeMeta && themeMeta.setAttribute('content', html.dataset.theme === 'light' ? '#ffffff' : '#1e1e1f');
+  syncThemeMeta();
 
-select.addEventListener("click", function () { elementToggleFunc(this); });
-
-// add event in all select items
-for (let i = 0; i < selectItems.length; i++) {
-  selectItems[i].addEventListener("click", function () {
-
-    let selectedValue = this.innerText.toLowerCase();
-    selectValue.innerText = this.innerText;
-    elementToggleFunc(select);
-    filterFunc(selectedValue);
-
+  $('[data-theme-btn]').addEventListener('click', function () {
+    const next = html.dataset.theme === 'light' ? 'dark' : 'light';
+    html.dataset.theme = next;
+    store.set('portfolio-theme', next);
+    syncThemeMeta();
   });
-}
 
-// filter variables
-const filterItems = document.querySelectorAll("[data-filter-item]");
 
-const filterFunc = function (selectedValue) {
 
-  for (let i = 0; i < filterItems.length; i++) {
+  /* ---------- langue : on garde l'onglet ouvert en changeant de version ---------- */
 
-    if (selectedValue === "all") {
-      filterItems[i].classList.add("active");
-    } else if (selectedValue === filterItems[i].dataset.category) {
-      filterItems[i].classList.add("active");
-    } else {
-      filterItems[i].classList.remove("active");
-    }
+  $$('[data-lang-btn]').forEach(function (link) {
+    link.addEventListener('click', function () {
+      store.set('portfolio-lang', link.dataset.langBtn);
+      link.href = link.getAttribute('href').split('#')[0] + location.hash;
+    });
+  });
 
+
+
+  /* ---------- animations d'apparition ---------- */
+
+  const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let revealObserver = null;
+
+  if (!reducedMotion && 'IntersectionObserver' in window) {
+    $$('.service-item, .timeline-item, .ref-group, .skills-item, .contact-card, .tech').forEach((el) => el.classList.add('reveal'));
+    revealObserver = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (!entry.isIntersecting) return;
+        entry.target.classList.add('in');
+        revealObserver.unobserve(entry.target);
+      });
+    }, { rootMargin: '0px 0px -6% 0px' });
   }
 
-}
-
-// add event in all filter button items for large screen
-let lastClickedBtn = filterBtn[0];
-
-for (let i = 0; i < filterBtn.length; i++) {
-
-  filterBtn[i].addEventListener("click", function () {
-
-    let selectedValue = this.innerText.toLowerCase();
-    selectValue.innerText = this.innerText;
-    filterFunc(selectedValue);
-
-    lastClickedBtn.classList.remove("active");
-    this.classList.add("active");
-    lastClickedBtn = this;
-
-  });
-
-}
+  const observeReveals = () => revealObserver && $$('article.active .reveal:not(.in)').forEach((el) => revealObserver.observe(el));
 
 
 
-// contact form variables
-const form = document.querySelector("[data-form]");
-const formInputs = document.querySelectorAll("[data-form-input]");
-const formBtn = document.querySelector("[data-form-btn]");
+  /* ---------- fiche projet ---------- */
 
-// add event to all form input field
-for (let i = 0; i < formInputs.length; i++) {
-  formInputs[i].addEventListener("input", function () {
+  const modal = $('[data-project-modal]');
+  const modalBody = $('[data-modal-body]');
 
-    // check form validation
-    if (form.checkValidity()) {
-      formBtn.removeAttribute("disabled");
-    } else {
-      formBtn.setAttribute("disabled", "");
+  function openProject(slug) {
+    const link = $$('[data-project]').find((a) => a.dataset.project === slug);
+    if (!link) return false;
+    modalBody.innerHTML = $('.project-detail', link.parentElement).innerHTML;
+    if (!modal.open) modal.showModal();
+    modal.scrollTop = 0;
+    return true;
+  }
+
+  // l'adresse revient à #portfolio dès la fermeture, sans attendre l'événement « close »
+  function closeProject() {
+    if (modal.open) modal.close();
+    if (location.hash.indexOf('#portfolio/') === 0) history.replaceState(null, '', '#portfolio');
+  }
+
+  $('[data-modal-close]').addEventListener('click', closeProject);
+
+  // clic sur le fond assombri
+  modal.addEventListener('click', (event) => { if (event.target === modal) closeProject(); });
+
+  // fermeture par la touche Échap ; ignorée si une autre fiche a été ouverte entre-temps
+  modal.addEventListener('close', function () { if (!modal.open) closeProject(); });
+
+
+
+  /* ---------- navigation par onglets, avec une adresse par onglet ---------- */
+
+  const pages = $$('[data-page]');
+  const navLinks = $$('[data-nav-link]');
+  const pageNames = pages.map((page) => page.dataset.page);
+  let currentPage = null;
+
+  function showPage(name) {
+    if (name === currentPage) return;
+    currentPage = name;
+
+    pages.forEach((page) => page.classList.toggle('active', page.dataset.page === name));
+
+    navLinks.forEach(function (link) {
+      const active = link.dataset.pageTarget === name;
+      link.classList.toggle('active', active);
+      if (active) { link.setAttribute('aria-current', 'page'); } else { link.removeAttribute('aria-current'); }
+    });
+
+    window.scrollTo(0, 0);
+    observeReveals();
+  }
+
+  function route() {
+    let hash = location.hash.slice(1);
+    try { hash = decodeURIComponent(hash); } catch (e) { /* adresse mal formée : on garde telle quelle */ }
+    const parts = hash.split('/');
+    const name = pageNames.indexOf(parts[0]) !== -1 ? parts[0] : 'about';
+
+    showPage(name);
+
+    if (name === 'portfolio' && parts[1]) {
+      if (!openProject(parts[1])) history.replaceState(null, '', '#portfolio');
+    } else if (modal.open) {
+      modal.close();
     }
+  }
 
+  window.addEventListener('hashchange', route);
+
+
+
+  /* ---------- portfolio : filtre par catégorie + recherche ---------- */
+
+  const filterItems = $$('[data-filter-item]');
+  const filterBtns = $$('[data-filter-btn]');
+  const select = $('[data-select]');
+  const selectItems = $$('[data-select-item]');
+  const selectValue = $('[data-select-value]');
+  const searchInput = $('[data-project-search]');
+  const emptyMessage = $('[data-project-empty]');
+  let activeKey = 'all';
+
+  function applyFilter() {
+    const query = plain(searchInput.value);
+    let visible = 0;
+
+    filterItems.forEach(function (item) {
+      const match = (activeKey === 'all' || item.dataset.categoryKey === activeKey)
+        && (!query || item.dataset.search.indexOf(query) !== -1);
+      item.classList.toggle('active', match);
+      if (match) visible++;
+    });
+
+    emptyMessage.hidden = visible > 0;
+  }
+
+  function setCategory(key) {
+    activeKey = key;
+    filterBtns.forEach((btn) => btn.classList.toggle('active', btn.dataset.filterKey === key));
+    const current = selectItems.find((btn) => btn.dataset.filterKey === key);
+    if (current) selectValue.textContent = current.textContent;
+    applyFilter();
+  }
+
+  function toggleSelect(open) {
+    select.classList.toggle('active', open);
+    select.setAttribute('aria-expanded', String(select.classList.contains('active')));
+  }
+
+  filterBtns.forEach((btn) => btn.addEventListener('click', () => setCategory(btn.dataset.filterKey)));
+
+  select.addEventListener('click', () => toggleSelect());
+
+  selectItems.forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      toggleSelect(false);
+      setCategory(btn.dataset.filterKey);
+    });
   });
-}
 
+  searchInput.addEventListener('input', applyFilter);
 
-
-// page navigation variables
-const navigationLinks = document.querySelectorAll("[data-nav-link]");
-const pages = document.querySelectorAll("[data-page]");
-
-// add event to all nav link
-for (let i = 0; i < navigationLinks.length; i++) {
-  navigationLinks[i].addEventListener("click", function () {
-
-    for (let i = 0; i < pages.length; i++) {
-      if (this.innerHTML.toLowerCase() === pages[i].dataset.page) {
-        pages[i].classList.add("active");
-        navigationLinks[i].classList.add("active");
-        window.scrollTo(0, 0);
-      } else {
-        pages[i].classList.remove("active");
-        navigationLinks[i].classList.remove("active");
-      }
-    }
-
+  // clic sur une étiquette de technologie : on filtre dessus
+  document.addEventListener('click', function (event) {
+    const tag = event.target.closest('[data-tag]');
+    if (!tag) return;
+    searchInput.value = tag.dataset.tag;
+    setCategory('all');
+    searchInput.scrollIntoView({ block: 'center', behavior: reducedMotion ? 'auto' : 'smooth' });
   });
-}
+
+
+
+  /* ---------- copier dans le presse-papiers ---------- */
+
+  const toast = $('[data-toast]');
+  let toastTimer = null;
+
+  function copyText(text) {
+    if (navigator.clipboard && window.isSecureContext) return navigator.clipboard.writeText(text);
+
+    return new Promise(function (resolve, reject) {
+      const area = document.createElement('textarea');
+      area.value = text;
+      area.setAttribute('readonly', '');
+      area.style.position = 'fixed';
+      area.style.opacity = '0';
+      document.body.appendChild(area);
+      area.select();
+      const done = document.execCommand('copy');
+      area.remove();
+      if (done) { resolve(); } else { reject(new Error('copy failed')); }
+    });
+  }
+
+  document.addEventListener('click', function (event) {
+    const btn = event.target.closest('[data-copy]');
+    if (!btn) return;
+
+    copyText(btn.dataset.copy).then(function () {
+      toast.textContent = toast.dataset.copied;
+      toast.classList.add('show');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => toast.classList.remove('show'), 2000);
+    }).catch(function () { /* copie refusée par le navigateur : le lien reste utilisable */ });
+  });
+
+
+
+  /* ---------- impression ---------- */
+
+  $$('[data-print]').forEach((btn) => btn.addEventListener('click', () => window.print()));
+
+
+
+  route();
+
+})();

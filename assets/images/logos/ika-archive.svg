@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" font-family="Segoe UI, Arial, sans-serif">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#3e6b4a"/><stop offset="1" stop-color="#1b3322"/></linearGradient></defs>
+<rect width="640" height="400" fill="url(#g)"/>
+<circle cx="560" cy="50" r="150" fill="#fff" opacity=".06"/><circle cx="60" cy="380" r="120" fill="#fff" opacity=".06"/>
+<g transform="translate(240 75) scale(1.6)" fill="#fff"><rect x="8" y="14" width="84" height="22" rx="5"/><path d="M16 42v44h68V42" fill="none" stroke="#fff" stroke-width="6"/><path d="M38 56h24" stroke="#fff" stroke-width="8" stroke-linecap="round"/></g>
+<text x="320" y="320" font-size="40" font-weight="600" text-anchor="middle" fill="#fff">Ika Archive</text>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" font-family="Segoe UI, Arial, sans-serif">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#875a7b"/><stop offset="1" stop-color="#432c3d"/></linearGradient></defs>
+<rect width="640" height="400" fill="url(#g)"/>
+<circle cx="560" cy="50" r="150" fill="#fff" opacity=".06"/><circle cx="60" cy="380" r="120" fill="#fff" opacity=".06"/>
+<g transform="translate(240 75) scale(1.6)" fill="#fff"><rect x="22" y="14" width="56" height="74" rx="6" fill="none" stroke="#fff" stroke-width="6"/><rect x="37" y="7" width="26" height="14" rx="4"/><path d="M33 40l6 6 11-12M33 66l6 6 11-12M58 43h11M58 69h11" fill="none" stroke="#fff" stroke-width="6"/></g>
+<text x="320" y="320" font-size="40" font-weight="600" text-anchor="middle" fill="#fff">ONEA — Audit</text>
+</svg>
