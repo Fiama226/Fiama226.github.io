@@ -2085,6 +2085,10 @@ article.active { animation: pageIn 0.45s ease backwards; }
 
   .service-item, .contact-card { border: 1px solid #ccc; }
 
+  h2, h3, h4, header, .title-wrapper { break-after: avoid; }
+
+  article.resume, article.portfolio, article.contact { break-before: page; }
+
   .reveal { opacity: 1 !important; transform: none !important; }
 
   article + article { border-top: 1px solid #ccc; padding-top: 18px; }
